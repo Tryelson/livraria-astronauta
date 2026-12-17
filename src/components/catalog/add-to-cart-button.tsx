@@ -23,13 +23,14 @@ export function AddToCartButton({
       type="button"
       size={size}
       className={className}
+      disabled={book.isAvailable === false}
       onClick={() => {
         addItem(book);
         openDrawer();
       }}
     >
       <ShoppingBag className="size-4" />
-      Adicionar ao carrinho
+      {book.isAvailable === false ? "Indisponível" : "Adicionar ao carrinho"}
     </Button>
   );
 }

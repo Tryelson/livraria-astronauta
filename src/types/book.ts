@@ -9,6 +9,7 @@ export type Book = {
   price: number;
   originalPrice?: number;
   discountPercent?: number;
+  isAvailable?: boolean;
   isNew?: boolean;
   isFeatured?: boolean;
   isBestseller?: boolean;

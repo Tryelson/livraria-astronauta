@@ -63,6 +63,8 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
   }, [items, hydrated]);
 
   const addItem = useCallback((book: Book, quantity = 1) => {
+    if (book.isAvailable === false) return;
+
     setItems((prev) => {
       const existing = prev.find((i) => i.book.id === book.id);
       if (existing) {
