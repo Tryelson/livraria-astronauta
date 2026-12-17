@@ -18,10 +18,11 @@ export function BookCardAddButton({ book }: BookCardAddButtonProps) {
       size="sm"
       variant="ghost"
       className="book-card__cta"
+      disabled={book.isAvailable === false}
       onClick={() => addItem(book)}
     >
       <ShoppingBag className="size-3.5" aria-hidden />
-      Adicionar
+      {book.isAvailable === false ? "Indisponível" : "Adicionar"}
     </Button>
   );
 }

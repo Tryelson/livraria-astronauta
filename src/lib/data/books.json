@@ -63,6 +63,7 @@
     "categorySlug": "literatura",
     "coverUrl": "/livraria-images/stendhal-o-vermelho-e-o-negro.jpeg",
     "price": 49.90,
+    "isAvailable": false,
     "synopsis": "Julien Sorel ambiciona subir na sociedade francesa do século XIX, entre paixão, hipocrisia e revolta. Obra-prima de Stendhal sobre desejo, classe e destino."
   },
   {
@@ -195,6 +196,7 @@
     "categorySlug": "literatura",
     "coverUrl": "/livraria-images/a-metamorfose-franz-kafka.jpeg",
     "price": 19.90,
+    "isAvailable": false,
     "synopsis": "Gregor Samsa acorda transformado em inseto e vê sua vida e sua família desmoronarem. Um dos textos mais perturbadores e influentes de Kafka sobre alienação e absurdo."
   },
   {
@@ -256,6 +258,7 @@
     "coverUrl": "/livraria-images/jane-austen-orgulho-e-preconceito.jpeg",
     "price": 24.90,
     "isBestseller": true,
+    "isAvailable": false,
     "synopsis": "Elizabeth Bennet e Mr. Darcy atravessam mal-entendidos, ironia e convenções sociais. O romance mais amado de Jane Austen sobre amor e juízo."
   },
   {

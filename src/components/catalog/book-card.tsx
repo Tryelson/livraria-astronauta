@@ -49,6 +49,11 @@ export function BookCard({ book, className }: BookCardProps) {
           sizes="(max-width: 640px) 50vw, (max-width: 1280px) 25vw, 200px"
           className="book-card__cover-img"
         />
+        {book.isAvailable === false && (
+          <span className="absolute inset-x-0 top-1/2 z-3 -translate-y-1/2 bg-background/90 px-2 py-2 text-center text-xs font-bold uppercase tracking-wider text-muted-foreground">
+            Indisponível
+          </span>
+        )}
         {book.isNew && (
           <span className="book-card__ribbon">
             <Rocket className="size-3 shrink-0" aria-hidden />
@@ -72,9 +77,15 @@ export function BookCard({ book, className }: BookCardProps) {
               {formatPrice(book.originalPrice)}
             </span>
           )}
-          <span className="book-card__price shadow-brand-glow">
-            {formatPrice(book.price)}
-          </span>
+          {book.isAvailable === false ? (
+            <span className="text-sm font-semibold text-muted-foreground">
+              Indisponível
+            </span>
+          ) : (
+            <span className="book-card__price shadow-brand-glow">
+              {formatPrice(book.price)}
+            </span>
+          )}
         </div>
 
         <BookCardAddButton book={book} />
